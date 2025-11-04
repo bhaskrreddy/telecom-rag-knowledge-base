@@ -1,0 +1,38 @@
+# In project root, create .gitignore
+cat > .gitignore << 'EOF'
+# Environment variables (NEVER commit API keys!)
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Data files (don't commit large data)
+data/*.jsonl
+data/*.json
+!data/.gitkeep
+
+# Generated files
+indexes/
+results/
+logs/
+*.pkl
+*.index
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+EOF

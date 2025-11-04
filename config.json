@@ -1,0 +1,34 @@
+{
+  "data": {
+    "input_folder": "data",
+    "output_folder": "results",
+    "indexes_folder": "indexes",
+    "logs_folder": "logs",
+    "kb_file": "data/telecom_kb.jsonl",
+    "eval_questions_file": "data/telecom_eval_questions.jsonl"
+  },
+  "models": {
+    "llm_model": "llama-3.3-70b-versatile",
+    "llm_model_fast": "llama-3.1-8b-instant",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  "retrieval": {
+    "top_k": 5,
+    "bm25_top_k": 5,
+    "semantic_top_k": 5,
+    "rrf_k_param": 60,
+    "mmr_lambda": 0.7
+  },
+  "generation": {
+    "temperature": 0.1,
+    "temperature_chatbot": 0.7,
+    "max_tokens": 512,
+    "max_tokens_chatbot": 300
+  },
+  "evaluation": {
+    "num_questions": 5,
+    "save_basic_results": true,
+    "save_metrics": true
+  }
+}
